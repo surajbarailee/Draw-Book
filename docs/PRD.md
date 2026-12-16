@@ -295,6 +295,8 @@ copybook/
     input/
       mapping.ts            # pure: normalise, rotate, region → page
       pointer.ts            # pointer listeners, coalesced events, hover
+      capabilities.ts       # pure: detect pressure / hover support from events
+      eventRate.ts          # event rate for diagnostics
     calibration/
       calibration.ts        # pure: default region, two-tap → region, aspect fit
       calibrationView.ts    # calibration UI
@@ -309,11 +311,13 @@ copybook/
       startView.ts
       menu.ts
       diagnostics.ts
-      fullscreenGuard.ts
+      fullscreen.ts         # enter full screen + pause overlay
     export/
       png.ts                # render page at fixed resolution, download
   tests/
     mapping.test.ts
+    capabilities.test.ts
+    eventRate.test.ts
     calibration.test.ts
     strokes.test.ts
 ```
