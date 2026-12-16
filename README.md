@@ -29,4 +29,20 @@ Built on standard Pointer Events, with no OS- or vendor-specific code. It should
 
 ## Stack
 
-Vite, TypeScript, Canvas 2D, [perfect-freehand](https://github.com/steveruizok/perfect-freehand), IndexedDB. Everything is stored locally in the browser; there are no accounts.
+Vite, TypeScript 7, Canvas 2D, [perfect-freehand](https://github.com/steveruizok/perfect-freehand), IndexedDB. Everything is stored locally in the browser; there are no accounts.
+
+## Development
+
+Requires Node 22+.
+
+```sh
+npm install
+npm run dev      # dev server
+npm test         # unit tests (Vitest)
+npm run lint     # lint and format check (Biome)
+npm run build    # type-check and production build
+```
+
+Every push to `master` is tested, built and deployed to GitHub Pages: <https://surajbarailee.github.io/Draw-Book/>
+
+The full spec is in [`docs/PRD.md`](docs/PRD.md).
